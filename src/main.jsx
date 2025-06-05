@@ -1,4 +1,5 @@
 import { render } from 'preact'
-import App from './app.jsx'
+import './styles/globalStyle.css'
+import App from './pages/app.jsx'
 
 render(<App />, document.getElementById('app'))
