@@ -22,9 +22,34 @@
                 margin: 0 1rem;
 
                 a {
-                    font-weight: var(--font-500);
+                    font-weight: var(--font-700);
                 }
             }
         }
+    }
+}
+
+
+.containerRegister {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    
+    .login, .register {
+        font-weight: var(--font-700);
+        font-size: inherit;
+        color: var(--color-grayishViolet); 
+        cursor: pointer;
+        padding: 1rem 1.5rem;
+        border: none;
+        border-radius: 2rem;
+
+        background-color: transparent;
+    }
+
+    .register {
+        background-color: var(--color-cyan);
+        color: white;
     }
 }

@@ -11,9 +11,9 @@ export default function Header () {
                     <li><a href="#Resource">Resource</a></li>
                 </ul>
             </nav>
-            <div>
-                <button>Login</button>
-                <button>Sign Up</button>
+            <div className={css.containerRegister}>
+                <button className={css.login}>Login</button>
+                <button className={css.register}>Sign Up</button>
             </div>
         </header>
     )
