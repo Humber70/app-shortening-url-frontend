@@ -1,0 +1,52 @@
+.containerLayout {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+
+    margin: 0 auto;
+    max-width: 1024px;
+}
+
+.sectionIllustrator {
+    position: relative;
+    margin-top: 6rem;
+    display: flex;
+    align-items: center;
+    justify-content: stretch;
+
+    .contentDescription {
+        
+        h1 {
+            color: var(--color-veryDarkBlue);
+            margin: 0 auto;
+            line-height: 3.7rem;
+            font-size: 3.5rem;
+        }
+
+        p {
+            color: var(--color-grayishViolet);
+        }
+
+        button {
+            width: 25%;
+            background-color: var(--color-cyan);
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 1rem;
+            padding: 10px 20px;
+        }
+    }
+
+    .contentImageIllustrator {
+        width: 45%;
+        img {
+            width: 600px;
+            object-fit: fill;
+            position: absolute;
+            height: auto;
+            top: -4.3rem;
+        }
+    }
+
+}
