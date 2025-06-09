@@ -26,16 +26,6 @@
         p {
             color: var(--color-grayishViolet);
         }
-
-        button {
-            width: 25%;
-            background-color: var(--color-cyan);
-            color: white;
-            border: none;
-            cursor: pointer;
-            border-radius: 1rem;
-            padding: 10px 20px;
-        }
     }
 
     .contentImageIllustrator {

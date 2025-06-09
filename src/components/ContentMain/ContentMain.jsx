@@ -1,3 +1,4 @@
+import Button from '../Button/Button'
 import css from './ContentMain.module.css'
 
 export default function ContentMain () {
@@ -7,7 +8,7 @@ export default function ContentMain () {
           <div className={css.contentDescription}>
             <h1>More than just shorter links</h1>
             <p>Build your brand’s recognition and get detailed insights on how your links are performing.</p>
-            <button>Get Started</button>
+            <Button />
           </div>
           <div className={css.contentImageIllustrator}>
             <img src="/assets/images/illustration-working.svg" alt="illustration-working" />

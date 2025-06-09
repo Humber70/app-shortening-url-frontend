@@ -1,9 +1,11 @@
+import Button from "../Button/Button"
+
 export default function Footer () {
     return (
         <footer>
             <div>
                 <h1>Boost your links today</h1>
-                <button>Get Started</button>
+                <Button />
             </div>
         <img src="/assets/images/logo.svg" alt="logo" />
             <ol>
