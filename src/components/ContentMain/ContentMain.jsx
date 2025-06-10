@@ -1,4 +1,6 @@
 import Button from '../Button/Button'
+import Input from '../Input/Input'
+
 import css from './ContentMain.module.css'
 
 export default function ContentMain () {
@@ -15,10 +17,7 @@ export default function ContentMain () {
           </div>
         </section>
         <section>
-          <form onSubmit={ e => e.preventDefault() }>
-            <input type="text" placeholder="shorten a linkg here..."/>
-            <button type="submit">shorten it!</button>
-          </form>
+          <Input />
         </section>
         <section>
           <h1>Advanced Statistics</h1>
