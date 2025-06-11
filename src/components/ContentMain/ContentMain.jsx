@@ -19,9 +19,10 @@ export default function ContentMain () {
         <section>
           <Input />
         </section>
-        <section>
+        <section className={css.sectionInfo}>
           <h1>Advanced Statistics</h1>
-          <p>Track how your links are performing across the web with our advanced statistics dashboard.</p>
+          <p>Track how your links are performing across the web with </p> 
+          <p>our advanced statistics dashboard.</p>
         </section>
         <section>
           <ol>
