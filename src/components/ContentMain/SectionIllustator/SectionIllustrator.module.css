@@ -1,0 +1,35 @@
+.sectionIllustrator {
+    position: relative;
+    margin-top: 6rem;
+    display: flex;
+    align-items: center;
+    justify-content: stretch;
+
+    .contentDescription {
+        
+        h1 {
+            color: var(--color-veryDarkBlue);
+            margin: 0 auto;
+            line-height: 3.7rem;
+            font-size: 3.5rem;
+        }
+
+        p {
+            line-height: 2rem;
+            padding: 1rem 0;
+            color: var(--color-grayishViolet);
+        }
+    }
+
+    .contentImageIllustrator {
+        width: 45%;
+        img {
+            width: 600px;
+            object-fit: fill;
+            position: absolute;
+            height: auto;
+            top: -4.3rem;
+        }
+    }
+
+}
