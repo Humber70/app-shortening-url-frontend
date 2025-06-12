@@ -1,0 +1,17 @@
+.sectionInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+    h1 {
+        color: var(--color-veryDarkBlue);
+        font-size: 2.5rem;
+    }
+
+    p {
+        line-height: 2rem;
+        color: var(--color-grayishViolet);
+    }
+}
