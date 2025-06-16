@@ -1,5 +1,5 @@
 import css from './SectionIllustrator.module.css'
-import Button from "../../Button/Button"
+import Button from "../../ui/Button/Button"
 
 export default function SectionIllustrator () {
   return (

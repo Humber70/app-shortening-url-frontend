@@ -1,5 +1,5 @@
 import './SectionCards.module.css'
-import Cards from '../../Cards/Cards'
+import Cards from '../../ui/Cards/Cards'
 
 export default function SectionCards () {
   return (
