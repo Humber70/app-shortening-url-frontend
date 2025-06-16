@@ -1,0 +1,16 @@
+.contentCards {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.contentCards::before {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  content: '';
+  width: 70%;
+  height: 10px;
+  background-color: var(--color-cyan);
+}

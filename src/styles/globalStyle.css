@@ -48,7 +48,7 @@
 
 body {
     margin: 0;
-
+    background-color: #f5f0f0;
     font-family: var(--font-root);
 }
 
