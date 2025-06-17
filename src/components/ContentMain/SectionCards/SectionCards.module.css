@@ -3,7 +3,23 @@
   display: flex;
   justify-content: center;
   gap: 1.5rem;
+
+  height: 350px;
 }
+
+.contentCards :nth-child(1) {
+  align-self: flex-start;
+}
+
+.contentCards :nth-child(2) {
+  align-self: center;
+}
+
+.contentCards :nth-child(3) {
+  align-self: flex-end;
+}
+
+
 
 .contentCards::before {
   position: absolute;
