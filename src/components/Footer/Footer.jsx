@@ -1,13 +1,14 @@
+import css from './Footer.module.css' 
 import Button from "../ui/Button/Button"
 
 export default function Footer () {
     return (
-        <footer>
-            <div>
+        <footer className={css.footer}>
+            <div className={css.sectionButtonFooter}>
                 <h1>Boost your links today</h1>
                 <Button />
             </div>
-        <img src="/assets/images/logo.svg" alt="logo" />
+            <img src="/assets/images/logo.svg" alt="logo" />
             <ol>
                 <li>Features</li>
                 <li><a href="">Link Shortening</a></li>
