@@ -49,6 +49,10 @@
         padding: .3rem 0;
     }
 
+    a:hover {
+      color: var(--color-cyan);
+    }
+
     .titleLink {
       color: white;
       font-weight: 700;
