@@ -1,7 +1,13 @@
 .footer {
+  margin-top: 6rem;
   width: 100%;
   background-color: var(--color-veryDarkViolet);
 
+  .logoFooter {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.8rem;
+  }
 }
 
 
@@ -28,10 +34,35 @@
 .sectionContactFooter {
   max-width: 1024px;
   margin: 0 auto;
+  padding: 4rem 0;
 
   display: flex;
   justify-content: space-evenly;
-  align-items: center;
+  align-items: flex-start;
   gap: 2rem;
 
+
+  ol {
+    margin: 0;
+
+    li {
+        padding: .3rem 0;
+    }
+
+    .titleLink {
+      color: white;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+  }
+
+}
+
+.sectionIconSocialFooter {
+
+  img {
+    padding: 0 .7rem;
+    cursor: pointer;
+  }
 }
