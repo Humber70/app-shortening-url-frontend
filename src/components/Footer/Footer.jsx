@@ -1,5 +1,6 @@
 import css from './Footer.module.css' 
 import Button from "../ui/Button/Button"
+import FooterSocialIcons from './FooterSocialIcons/FooterSocialIcons'
 
 export default function Footer () {
     return (
@@ -29,12 +30,7 @@ export default function Footer () {
                     <li><a href="">Careers</a></li>
                     <li><a href="">Contact</a></li> 
                 </ol>
-                <div className={css.sectionIconSocialFooter}>
-                    <img src="/assets/icons/icon-facebook.svg" alt="icon-facebook" />
-                    <img src="/assets/icons/icon-twitter.svg" alt="icon-twitter" />
-                    <img src="/assets/icons/icon-pinterest.svg" alt="icon-pinterest" />
-                    <img src="/assets/icons/icon-instagram.svg" alt="icon-instagram" />
-                </div>
+                <FooterSocialIcons />
             </div>
       </footer>
     )
