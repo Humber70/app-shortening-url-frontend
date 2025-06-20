@@ -24,6 +24,9 @@
                 a {
                     font-weight: var(--font-700);
                 }
+                a:hover {
+                    color: black;
+                }
             }
         }
     }
