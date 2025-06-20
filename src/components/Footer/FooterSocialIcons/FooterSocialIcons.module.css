@@ -1,0 +1,16 @@
+.sectionIconSocialFooter {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+
+  .iconSocial path{
+    display: block;
+    cursor: pointer;
+
+    &:hover {
+      fill: var(--color-cyan);
+    }
+  }
+
+
+}
