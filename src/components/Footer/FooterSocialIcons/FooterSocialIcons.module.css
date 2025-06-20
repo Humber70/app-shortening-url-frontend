@@ -3,11 +3,12 @@
   gap: 1rem;
   align-items: center;
 
-  .iconSocial path{
+  .iconSocial, path{
     display: block;
     cursor: pointer;
 
     &:hover {
+      background-color: transparent;
       fill: var(--color-cyan);
     }
   }
