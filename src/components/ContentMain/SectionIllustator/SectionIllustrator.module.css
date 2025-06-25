@@ -1,11 +1,9 @@
 .sectionIllustrator {
-    position: relative;
-    margin-top: 6rem;
-    display: flex;
-    align-items: center;
-    justify-content: stretch;
-
+    display: grid;
+    grid-template-columns: 50% 1fr;
+    column-gap: 1rem;
     .contentDescription {
+        align-self: center;
         
         h1 {
             color: var(--color-veryDarkBlue);
@@ -22,14 +20,7 @@
     }
 
     .contentImageIllustrator {
-        width: 45%;
-        img {
-            width: 600px;
-            object-fit: fill;
-            position: absolute;
-            height: auto;
-            top: -4.3rem;
-        }
+        overflow-x: hidden;
     }
 
 }
