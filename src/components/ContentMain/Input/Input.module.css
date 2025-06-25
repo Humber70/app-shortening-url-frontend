@@ -11,10 +11,20 @@ form {
 
   input {
     width: 80%;
-    padding: .8rem 1.5rem;
+    padding: 1rem 1.5rem;
     border-radius: .5rem;
     outline: none;
+    font-family: var(--font-root);
     border: none;
+    font-size: var(--font-body);
+    font-weight: var(--font-500);
+    color: var(--color-veryDarkBlue);
+
+
+    &::placeholder {
+      font-weight: var(--font-500);
+      color: var(--color-grayishViolet);
+    }
   }
   
   button {
@@ -25,5 +35,7 @@ form {
     color: white;
     font-weight: 800;
     background-color: var(--color-cyan);
+    font-family: var(--font-root);
+    font-size: var(--font-body);
   }
 }
