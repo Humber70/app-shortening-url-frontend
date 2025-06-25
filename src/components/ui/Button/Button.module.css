@@ -5,7 +5,10 @@
   cursor: pointer;
   border-radius: 1.5rem;
   padding: .8rem 2rem;
-  font-weight: 800;
+  
+  font-family: var(--font-root);
+  font-size: var(--font-body);
+  font-weight: var(--font-700);
 
   &:hover {
     background-color: rgb(150, 206, 224);
