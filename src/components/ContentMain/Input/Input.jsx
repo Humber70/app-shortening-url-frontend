@@ -1,4 +1,4 @@
-import './Input.module.css'
+import css from './Input.module.css'
 
 export default function Input () {
   return (
@@ -7,6 +7,10 @@ export default function Input () {
         <input type="text" placeholder="Shorten a linkg here..."/>
         <button type="submit">Shorten It!</button>
       </form>
+      <div className={css.contentResults}>
+        <p>https://helloworld.com.ar</p>
+        <button>Copy</button>
+      </div>
     </section>
   )
 }

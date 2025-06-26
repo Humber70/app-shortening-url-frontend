@@ -37,5 +37,21 @@ form {
     background-color: var(--color-cyan);
     font-family: var(--font-root);
     font-size: var(--font-body);
+
+    &:hover {
+      background-color: #96cee0;
+    }
   }
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  
+  .contentResults {
+    display: flex;
+    justify-content: space-between;
+  }
+
 }
