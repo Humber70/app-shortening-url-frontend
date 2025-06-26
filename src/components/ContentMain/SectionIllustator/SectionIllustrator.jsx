@@ -6,7 +6,10 @@ export default function SectionIllustrator () {
     <section className={css.sectionIllustrator}>
       <div className={css.contentDescription}>
         <h1>More than just shorter links</h1>
-        <p>Build your brand’s recognition and get detailed insights on how your links are performing.</p>
+        <div className={css.content}>
+          <p>Build your brand’s recognition and get detailed </p>
+          <p>insights on how your links are performing.</p>
+        </div>
         <Button />
       </div>
       <div className={css.contentImageIllustrator}>

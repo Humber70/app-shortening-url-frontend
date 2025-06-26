@@ -1,7 +1,8 @@
 .sectionIllustrator {
     display: grid;
-    grid-template-columns: 50% 1fr;
+    grid-template-columns: 60% 1fr;
     column-gap: 1rem;
+
     .contentDescription {
         align-self: center;
         
@@ -9,18 +10,27 @@
             color: var(--color-veryDarkBlue);
             margin: 0 auto;
             line-height: 3.7rem;
-            font-size: 3.5rem;
+            font-size: 4rem;
         }
 
-        p {
-            line-height: 2rem;
-            padding: 1rem 0;
-            color: var(--color-grayishViolet);
+        .content {
+            padding-bottom: 2rem;
+            padding-top: 1rem;
+            
+            p {
+                font-size: var(--font-body);
+                color: var(--color-grayishViolet);
+            }
         }
+
     }
 
     .contentImageIllustrator {
         overflow-x: hidden;
+
+        img {
+            width: 600px;
+        }
     }
 
 }
