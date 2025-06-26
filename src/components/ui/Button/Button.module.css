@@ -11,6 +11,6 @@
   font-weight: var(--font-700);
 
   &:hover {
-    background-color: rgb(150, 206, 224);
+    background-color: #96cee0;
   }
 }
