@@ -9,14 +9,30 @@
     justify-content: space-between;
     align-items: center;
     flex-wrap: nowrap;
+}
+
+.contentNavigator {
+    display: flex;
+    align-items: center;
+    .contentLogo {
+        display: flex;
+        img {
+            object-fit: contain;
+        }
+
+        .navigationActive {
+            display: none;
+        }
+    }
 
     .navigation {
         display: flex;
         gap: 1rem;
         align-items: center;
 
-
         .listNavigation {
+            margin: 0;
+
             li {
                 display: inline-block;
                 margin: 0 1rem;
@@ -65,5 +81,12 @@
         &:hover {
             background-color: #96cee0;
         }
+    }
+}
+
+/* Responsive component header */
+@media (max-width: 1024px) {
+    .navigationActive {
+        overflow: visible;
     }
 }
