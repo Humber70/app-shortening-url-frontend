@@ -1,16 +1,25 @@
 import css from './Header.module.css'
+import { useState } from 'react';
 
 export default function Header () {
+    const [toggleNavigation, setToggleNavigation] = useState(false);
+    const handleToggleNavigation = () => setToggleNavigation(!toggleNavigation)
+
     return (
         <header className={css.header}>
-            <nav className={css.navigation}>
-                <img src="/assets/images/logo.svg" alt="logo" />
-                <ul className={css.listNavigation}>
-                    <li><a href="#">Features</a></li>
-                    <li><a href="#Pricing">Pricing</a></li>
-                    <li><a href="#Resource">Resource</a></li>
-                </ul>
-            </nav>
+            <div className={css.contentNavigator}>
+                <div className={css.contentLogo}>
+                    <img src="/assets/images/logo.svg" alt="logo" />
+                    <button className={css.navigationActive} onClick={handleToggleNavigation}>{toggleNavigation ? 'open' : 'close'}</button>
+                </div>
+                <nav className={css.navigation}>
+                    <ul className={css.listNavigation}>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#Pricing">Pricing</a></li>
+                        <li><a href="#Resource">Resource</a></li>
+                    </ul>
+                </nav>
+            </div>
             <div className={css.containerRegister}>
                 <button className={css.login}>Login</button>
                 <button className={css.register}>Sign Up</button>
