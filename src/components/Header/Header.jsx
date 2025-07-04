@@ -1,8 +1,9 @@
 import css from './Header.module.css'
 import { useState } from 'react';
+import IconBar from '../ui/IconBar/IconBar';
 
 export default function Header () {
-    const [toggleNavigation, setToggleNavigation] = useState(false);
+    const [toggleNavigation, setToggleNavigation] = useState(true);
     const handleToggleNavigation = () => setToggleNavigation(!toggleNavigation)
 
     return (
@@ -10,7 +11,7 @@ export default function Header () {
             <div className={css.contentNavigator}>
                 <div className={css.contentLogo}>
                     <img src="/assets/images/logo.svg" alt="logo" />
-                    <button className={css.navigationActive} onClick={handleToggleNavigation}>{toggleNavigation ? 'open' : 'close'}</button>
+                    <IconBar eventOnClick={handleToggleNavigation} />
                 </div>
                 <nav className={css.navigation}>
                     <ul className={css.listNavigation}>
