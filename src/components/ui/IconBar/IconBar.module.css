@@ -1,0 +1,9 @@
+.iconBar {
+  cursor: pointer;
+}
+
+@media (min-width: 1024px) {
+  .iconBar {
+    display: none;
+  }
+}
