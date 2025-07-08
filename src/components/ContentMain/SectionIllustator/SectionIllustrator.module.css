@@ -34,3 +34,19 @@
     }
 
 }
+
+@media (max-width: 1024px) {
+    .sectionIllustrator {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        
+        .contentImageIllustrator {
+            width: 100%;
+            margin-left: 3rem;
+            object-fit: contain;
+        }
+    }
+}
