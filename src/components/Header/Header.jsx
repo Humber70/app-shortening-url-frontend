@@ -13,17 +13,17 @@ export default function Header () {
                     <img src="/assets/images/logo.svg" alt="logo" />
                     <IconBar eventOnClick={handleToggleNavigation} />
                 </div>
-                <nav className={css.navigation}>
+                <nav className={`${css.navigation} ${css.disable}`}>
                     <ul className={css.listNavigation}>
                         <li><a href="#">Features</a></li>
                         <li><a href="#Pricing">Pricing</a></li>
                         <li><a href="#Resource">Resource</a></li>
                     </ul>
+                    <div className={`${css.containerRegister}`}>
+                        <button className={css.login}>Login</button>
+                        <button className={css.register}>Sign Up</button>
+                    </div>
                 </nav>
-            </div>
-            <div className={css.containerRegister}>
-                <button className={css.login}>Login</button>
-                <button className={css.register}>Sign Up</button>
             </div>
         </header>
     )
