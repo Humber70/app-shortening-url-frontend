@@ -22,7 +22,7 @@ export default function Input () {
         <button type="submit">Shorten It!</button>
       </form>
       <div className={css.contentResults}>
-        <p>https://helloworld.com.ar</p>
+        <p className={css.urlPrompt}>https://helloworld.com.ar</p>
 
         <div className={css.contentResultAndButtom}>
           <p className={css.resultShortedUrl}>https://rel.link/k4lkyk</p>
