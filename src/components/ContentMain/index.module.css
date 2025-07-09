@@ -6,3 +6,9 @@
     margin: 0 auto;
     max-width: 1024px;
 }
+
+@media (max-width: 1024px) {
+    .containerLayout {
+        margin: 0 2rem;
+    }
+}
