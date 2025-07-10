@@ -31,3 +31,18 @@
   height: 10px;
   background-color: var(--color-cyan);
 }
+
+@media (max-width: 1024px) {
+  .contentCards {
+    flex-direction: column;
+    gap: 5rem;
+    height: auto;
+  }
+
+  .contentCards::before {
+    top: 0;
+    width: 10px;
+    height: 70%;
+    left: 50%;
+  }
+}
