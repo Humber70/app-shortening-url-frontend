@@ -43,6 +43,6 @@
     top: 0;
     width: 10px;
     height: 70%;
-    left: 50%;
+    place-self: center;
   }
 }

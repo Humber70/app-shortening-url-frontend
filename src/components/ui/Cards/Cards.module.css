@@ -34,7 +34,7 @@
   }
 
   .circle {
-    left: 9rem;
+    place-self: center;
   }
 }
 
