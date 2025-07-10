@@ -28,4 +28,14 @@
   }
 }
 
+@media (max-width: 1024px) {
+  .itemCard {
+    text-align: center;
+  }
+
+  .circle {
+    left: 9rem;
+  }
+}
+
 
