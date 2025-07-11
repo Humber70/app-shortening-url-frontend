@@ -3,7 +3,7 @@ import { useState } from 'react';
 import IconBar from '../ui/IconBar/IconBar';
 
 export default function Header () {
-    const [toggleNavigation, setToggleNavigation] = useState(true);
+    const [toggleNavigation, setToggleNavigation] = useState(false);
     const handleToggleNavigation = () => setToggleNavigation(!toggleNavigation)
 
     return (
@@ -13,7 +13,7 @@ export default function Header () {
                     <img src="/assets/images/logo.svg" alt="logo" />
                     <IconBar eventOnClick={handleToggleNavigation} />
                 </div>
-                <nav className={`${css.navigation} ${css.disable}`}>
+                <nav className={`${css.navigation} ${!toggleNavigation && css.disable}`}>
                     <ul className={css.listNavigation}>
                         <li><a href="#">Features</a></li>
                         <li><a href="#Pricing">Pricing</a></li>
