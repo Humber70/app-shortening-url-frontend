@@ -122,8 +122,6 @@
         background-color: var(--color-darkViolet);
         border-radius: 1rem;
         padding: 1rem;
-
-        transition: opacity .3s ease-in;
         
         .listNavigation {
             border-top-right-radius: 1rem;
@@ -166,8 +164,11 @@
 
     }
 
-    .navigation.disable {
-        transition: all .3s ease-out;
+    .navigation.isOpen {
+        transition: opacity .3s ease-in;
+        opacity: 1;
+    }
+    .navigation.isClose {
         opacity: 0;
     }
 }
