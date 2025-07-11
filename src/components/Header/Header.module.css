@@ -1,5 +1,4 @@
 .header {
-
     max-width: 1024px;
     margin-left: auto;
     margin-right: auto;
@@ -12,6 +11,7 @@
 }
 
 .contentNavigator {
+    width: 100%;
     display: flex;
     align-items: center;
 
@@ -24,12 +24,15 @@
     }
 
     .navigation {
+        width: 100%;
         display: flex;
         gap: 1rem;
-        align-items: center;        
+        align-items: center;
+        justify-content: space-between;
 
         .listNavigation {
             margin: 0;
+            justify-self: flex-start;
 
             li {
                 display: inline-block;
@@ -50,8 +53,8 @@
 .containerRegister {
     display: flex;
     align-items: center;
-    justify-content: center;
     gap: 1rem;
+    justify-self: flex-end;
     
     .login, .register {
         font-family: var(--font-root);
