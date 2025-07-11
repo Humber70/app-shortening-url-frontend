@@ -13,7 +13,7 @@ export default function Header () {
                     <img src="/assets/images/logo.svg" alt="logo" />
                     <IconBar eventOnClick={handleToggleNavigation} />
                 </div>
-                <nav className={`${css.navigation} ${!toggleNavigation && css.disable}`}>
+                <nav className={`${css.navigation} ${toggleNavigation ? css.isOpen : css.isClose}`}>
                     <ul className={css.listNavigation}>
                         <li><a href="#">Features</a></li>
                         <li><a href="#Pricing">Pricing</a></li>
