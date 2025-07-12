@@ -17,3 +17,9 @@
     }
 
 }
+
+@media (max-width: 1024px) {
+    .sectionInfo {
+        text-align: center;
+    }
+}
