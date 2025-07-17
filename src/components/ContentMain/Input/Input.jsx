@@ -1,36 +1,47 @@
 import { useState } from 'react'
 import css from './Input.module.css'
+import CardShortenUrl from './CardShortenUrl/CardShortenUrl'
+
+import { getUrlShortened } from '../../../services/serviceShorten'
 
 export default function Input () {
-  const [textCopy, setTextCopy] = useState(false)
-  const textUrl = 'hey bro'
 
-  const handleCopy = async () => {
-    try {
-      await navigator.clipboard.writeText(textUrl)
-      setTextCopy(true)
-      setTimeout(() => setTextCopy(false), 5000)
-    }catch(error) {
-      console.log('error')
-    }
+  const [loading, setLoading] = useState(false)
+  const [textUrl, setTextUrl] = useState('')
+  const [messageError, setMessageError] = useState(false)
+  const [dataResult, setDataResult] = useState([])
+
+  
+
+  const handleUrlChange = (e) => setTextUrl(e.target.value)
+
+  const handleSubmit = async (e) => {
+    e.preventDefault()
+    if(textUrl === '' || textUrl.length < 4) return setMessageError(true);
+    
+    setMessageError(false);
+    setLoading(true)
+
+    getUrlShortened(textUrl)
+    .then(async ( res ) => {
+      setDataResult([{url: textUrl, urlShorten: res}])
+      setLoading(false);
+      })
   }
 
+ 
   return (
+  <>
     <section className={css.sectionForm}>
-      <form onSubmit={ e => e.preventDefault() }>
-        <input type="text" placeholder="Shorten a linkg here..."/>
-        <button type="submit">Shorten It!</button>
+      <form onSubmit={ handleSubmit }>
+        <input type="text" placeholder="Shorten a linkg here..." onChange={handleUrlChange} value={textUrl}/>
+        <button type="submit">{loading ? 'Loading..' : 'Shorten It!'}</button>
+        {messageError && (<span>error</span> )}
       </form>
-      <div className={css.contentResults}>
-        <p className={css.urlPrompt}>https://helloworld.com.ar</p>
-
-        <div className={css.contentResultAndButtom}>
-          <p className={css.resultShortedUrl}>https://rel.link/k4lkyk</p>
-          <button onClick={handleCopy}>
-            {(!textCopy ? 'Copy' : 'Copied!')}
-          </button>
-        </div>
-      </div>
     </section>
+    {dataResult?.map(element => {
+      return <CardShortenUrl id={crypto.randomUUID()} data={element}/>
+    })}
+  </>
   )
 }
