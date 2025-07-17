@@ -34,10 +34,10 @@ export default function Input () {
   <>
     <section className={css.sectionForm}>
       <form onSubmit={ handleSubmit }>
-        <input type="text" placeholder="Shorten a linkg here..." onChange={handleUrlChange} value={textUrl}/>
+        <input className={messageError && css.error} type="text" placeholder="Shorten a linkg here..." onChange={handleUrlChange} value={textUrl}/>
         <button type="submit">{loading ? 'Loading..' : 'Shorten It!'}</button>
-        {messageError && (<span>error</span> )}
       </form>
+        {messageError && (<span className={css.messageError}>Please add link</span> )}
     </section>
     {dataResult?.map(element => {
       return <CardShortenUrl id={crypto.randomUUID()} data={element}/>
