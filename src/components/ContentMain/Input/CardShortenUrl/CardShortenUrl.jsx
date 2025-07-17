@@ -1,0 +1,35 @@
+import css from '../Input.module.css'
+import { useState } from 'react'
+
+export default function CardShortenUrl ({ data }) {
+
+  const {url, urlShorten, id} = data
+
+  const [textCopy, setTextCopy] = useState(false)
+  
+  console.log(data)
+
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(urlShorten)
+      setTextCopy(true)
+      setTimeout(() => setTextCopy(false), 5000)
+    }catch(error) {
+      console.log('error')
+    }
+  }
+  
+
+  return (
+    <div key={id} className={css.contentResults}>
+      <p className={css.urlPrompt}>{url}</p>
+
+      <div className={css.contentResultAndButtom}>
+        <p className={css.resultShortedUrl}>{urlShorten}</p>
+        <button onClick={handleCopy}>
+          {(!textCopy ? 'Copy' : 'Copied!')} 
+        </button>
+      </div>
+    </div>
+  )
+}
