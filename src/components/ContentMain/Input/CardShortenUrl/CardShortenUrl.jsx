@@ -1,9 +1,9 @@
-import css from '../Input.module.css'
+import css from './CardShortenUrl.module.css'
 import { useState } from 'react'
 
-export default function CardShortenUrl ({ data }) {
+export default function CardShortenUrl ({ data, id }) {
 
-  const {url, urlShorten, id} = data
+  const {url, urlShorten} = data
 
   const [textCopy, setTextCopy] = useState(false)
   
