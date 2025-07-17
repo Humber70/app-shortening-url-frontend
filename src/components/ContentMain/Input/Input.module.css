@@ -71,6 +71,11 @@ form {
   font-style: italic;
 }
 
+.displayResultContent {
+  position: relative;
+  top: -3rem;
+}
+
 @media (max-width: 1024px) {
   form {
     flex-direction: column;

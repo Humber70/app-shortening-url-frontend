@@ -25,7 +25,7 @@ export default function CardShortenUrl ({ data, id }) {
       <p className={css.urlPrompt}>{url}</p>
 
       <div className={css.contentResultAndButtom}>
-        <p className={css.resultShortedUrl}>{urlShorten}</p>
+        <a href={urlShorten} target={'_blank'} className={css.resultShortedUrl}>{urlShorten}</a>
         <button onClick={handleCopy}>
           {(!textCopy ? 'Copy' : 'Copied!')} 
         </button>
