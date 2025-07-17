@@ -165,10 +165,10 @@
     }
 
     .navigation.isOpen {
-        transition: opacity .3s ease-in;
-        opacity: 1;
+        transition: all .3s ease-in;
+        display: flex;
     }
     .navigation.isClose {
-        opacity: 0;
+        display: none;
     }
 }
