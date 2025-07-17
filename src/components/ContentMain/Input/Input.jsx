@@ -24,7 +24,9 @@ export default function Input () {
 
     getUrlShortened(textUrl)
     .then(async ( res ) => {
-      setDataResult([{url: textUrl, urlShorten: res}])
+      setDataResult(prev => {
+        return [...prev, {url: textUrl, urlShorten: res}]
+      })
       setLoading(false);
       })
   }
@@ -39,9 +41,11 @@ export default function Input () {
       </form>
         {messageError && (<span className={css.messageError}>Please add link</span> )}
     </section>
-    {dataResult?.map(element => {
-      return <CardShortenUrl id={crypto.randomUUID()} data={element}/>
-    })}
+    <section className={css.displayResultContent}>
+      {dataResult?.map(element => {
+        return <CardShortenUrl id={crypto.randomUUID()} data={element}/>
+      })}
+    </section>
   </>
   )
 }
