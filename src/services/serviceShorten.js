@@ -7,8 +7,14 @@ export const getUrlShortened = async (url) => {
         },
         body: JSON.stringify({url: url})
       })
+
+      console.log(res.ok)
+      if(!res.ok) {
+        throw new Error('error')
+      }
       const result = await res.json();
-      return result.shortenUrl.result_url
+      return result
+      
 
     }catch (error) {
       console.error('Error shortening URL: ', error);
