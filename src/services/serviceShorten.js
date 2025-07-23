@@ -13,7 +13,10 @@ export const getUrlShortened = async (url) => {
         throw new Error('error')
       }
       const result = await res.json();
-      return result
+      return {
+        urlShortened: result.shortenUrl.result_url,
+        urlOriginal: url
+      }
       
 
     }catch (error) {

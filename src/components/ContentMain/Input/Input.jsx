@@ -9,9 +9,7 @@ export default function Input () {
   const [loading, setLoading] = useState(false)
   const [textUrl, setTextUrl] = useState('')
   const [messageError, setMessageError] = useState(false)
-  const [dataResult, setDataResult] = useState(null)
-
-  /* el estado variable de textUrl PROVOCA RENDERIZADOOO VARIAS VECES */
+  const [dataResult, setDataResult] = useState([])
 
   const handleSubmit = async (e) => {
     e.preventDefault()
@@ -22,17 +20,20 @@ export default function Input () {
     try {
       setLoading(true)
       const response = await getUrlShortened(textUrl)
-      console.log(response)
-      setDataResult(prevUrls => {
-        const isExist = prevUrls.some(urls => urls === response)
-        if(!isExist) return [response, ...prevUrls]
-        return prevUrls
+
+      setDataResult(prevItem => {
+        console.log(prevItem)
+        const exist = prevItem.some(item => item.urlOriginal === response.urlOriginal)
+        if(!exist) return [...prevItem, response]
+        return [response]
       })
+
     } catch (error) {
       console.log(error)
       setMessageError(true)
     }finally {
       setLoading(false);
+      setTextUrl('')
     }
   }
 
