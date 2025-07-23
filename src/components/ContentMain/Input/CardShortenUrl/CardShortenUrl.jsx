@@ -3,7 +3,7 @@ import { useState } from 'react'
 
 export default function CardShortenUrl ({ data, id }) {
 
-  const {url, urlShorten} = data
+  const {urlOriginal: url, urlShortened: urlShorten} = data
 
   const [textCopy, setTextCopy] = useState(false)
   
