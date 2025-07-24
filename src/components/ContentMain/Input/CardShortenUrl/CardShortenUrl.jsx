@@ -1,9 +1,13 @@
 import css from './CardShortenUrl.module.css'
 import { useState } from 'react'
 
-export default function CardShortenUrl ({ data, id }) {
+export default function CardShortenUrl ({ data }) {
 
-  const {urlOriginal: url, urlShortened: urlShorten} = data
+  if(!data) {
+    return <p>loading...</p>
+  }
+
+  const {urlOriginal, urlShortened} = data
 
   const [textCopy, setTextCopy] = useState(false)
   
@@ -11,7 +15,7 @@ export default function CardShortenUrl ({ data, id }) {
 
   const handleCopy = async () => {
     try {
-      await navigator.clipboard.writeText(urlShorten)
+      await navigator.clipboard.writeText(urlShortened)
       setTextCopy(true)
       setTimeout(() => setTextCopy(false), 5000)
     }catch(error) {
@@ -21,11 +25,11 @@ export default function CardShortenUrl ({ data, id }) {
   
 
   return (
-    <div key={id} className={css.contentResults}>
-      <p className={css.urlPrompt}>{url}</p>
+    <div className={css.contentResults}>
+      <p className={css.urlPrompt}>{urlOriginal}</p>
 
       <div className={css.contentResultAndButtom}>
-        <a href={urlShorten} target={'_blank'} className={css.resultShortedUrl}>{urlShorten}</a>
+        <a href={urlShortened} target={'_blank'} className={css.resultShortedUrl}>{urlShortened}</a>
         <button onClick={handleCopy}>
           {(!textCopy ? 'Copy' : 'Copied!')} 
         </button>
