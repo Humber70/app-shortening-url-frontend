@@ -22,10 +22,10 @@ export default function Input () {
       const response = await getUrlShortened(textUrl)
 
       setDataResult(prevItem => {
-        console.log(prevItem)
         const exist = prevItem.some(item => item.urlOriginal === response.urlOriginal)
-        if(!exist) return [...prevItem, response]
-        return [response]
+
+        if(!exist) return [...prevItem, {...response, id: response.urlOriginal}]
+        return prevItem
       })
 
     } catch (error) {
@@ -47,8 +47,8 @@ export default function Input () {
       {messageError && <span className={css.messageError}>Please add link</span>}
     </section>
     <section className={css.displayResultContent}>
-      {dataResult?.map(element => {
-        return <CardShortenUrl id={crypto.randomUUID()} data={element}/>
+      {dataResult.length > 0 && dataResult.map(element => {
+        return <CardShortenUrl key={element.id} data={element}/>
       })}
     </section>
   </>
