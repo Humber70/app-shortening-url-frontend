@@ -62,6 +62,10 @@
         width: 100%;
       }
 
+      button:focus {
+        background-color: var(--color-darkViolet);
+      }
+
       .resultShortedUrl {
         align-self: flex-start;
       }
