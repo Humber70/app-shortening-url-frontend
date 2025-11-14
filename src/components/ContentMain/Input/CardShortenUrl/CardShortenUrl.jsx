@@ -7,7 +7,7 @@ export default function CardShortenUrl ({ data }) {
     return <p>loading...</p>
   }
 
-  const {urlOriginal, urlShortened} = data
+  const {urlPrompt, urlOutput} = data
 
   const [textCopy, setTextCopy] = useState(false)
   
@@ -15,21 +15,21 @@ export default function CardShortenUrl ({ data }) {
 
   const handleCopy = async () => {
     try {
-      await navigator.clipboard.writeText(urlShortened)
+      await navigator.clipboard.writeText(urlOutput)
       setTextCopy(true)
       setTimeout(() => setTextCopy(false), 5000)
     }catch(error) {
       console.log('error')
     }
   }
-  
+
 
   return (
     <div className={css.contentResults}>
-      <p className={css.urlPrompt}>{urlOriginal}</p>
+      <p className={css.urlPrompt}>{urlPrompt}</p>
 
       <div className={css.contentResultAndButtom}>
-        <a href={urlShortened} target={'_blank'} className={css.resultShortedUrl}>{urlShortened}</a>
+        <a href={urlOutput} target={'_blank'} className={css.resultShortedUrl}>{urlOutput}</a>
         <button onClick={handleCopy}>
           {(!textCopy ? 'Copy' : 'Copied!')} 
         </button>
