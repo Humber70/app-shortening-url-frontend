@@ -4,7 +4,7 @@ import { useFetch } from '../../../hooks/useFetch'
 
 export default function Input () {
 
-  const [loading, messageError, textUrl, data, { handleSubmit, handleChange, clearItem }] = useFetch()
+  const [loading, messageError, textUrl, data, { handleSubmit, handleChange }] = useFetch()
   
   return (
   <>
@@ -15,7 +15,6 @@ export default function Input () {
       </form>
       {messageError && <span className={css.messageError}>{messageError}</span>}
     </section>
-        <button onClick={clearItem}>clear</button>
 
     <section className={css.displayResultContent}>
       {data && data.map(element => {

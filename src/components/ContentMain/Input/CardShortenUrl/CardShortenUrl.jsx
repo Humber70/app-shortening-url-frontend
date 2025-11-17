@@ -11,15 +11,13 @@ export default function CardShortenUrl ({ data }) {
 
   const [textCopy, setTextCopy] = useState(false)
   
-  console.log(data)
-
   const handleCopy = async () => {
     try {
       await navigator.clipboard.writeText(urlOutput)
       setTextCopy(true)
       setTimeout(() => setTextCopy(false), 5000)
     }catch(error) {
-      console.log('error')
+      throw new Error(error)
     }
   }
 
