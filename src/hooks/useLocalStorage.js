@@ -8,15 +8,9 @@ export const useLocalStorage = (key, initialValue) => {
       return storaged ? JSON.parse(storaged) : initialValue
     }
     catch(error) {
-      console.log(error.message)
       return initialValue
     }
   })
-
-  function clearItem () {
-    localStorage.removeItem(key)
-    setData([])
-  }
 
   useEffect(() => {
 
@@ -29,5 +23,5 @@ export const useLocalStorage = (key, initialValue) => {
 
   }, [key, data])
 
-  return { data, setData, clearItem}
+  return { data, setData}
 }

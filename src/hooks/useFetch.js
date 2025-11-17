@@ -7,7 +7,7 @@ export const useFetch = () => {
   const [loading, setLoading] = useState(false)
   const [textUrl, setTextUrl] = useState('')
   const [messageError, setMessageError] = useState(false)
-  const {data, setData, clearItem} = useLocalStorage('url', '')
+  const {data, setData} = useLocalStorage('url', '')
 
 
   const handleSubmit = async (e) => {
@@ -36,7 +36,6 @@ export const useFetch = () => {
       })
 
     } catch (error) {
-      console.log(error.message)
       if(error.name === 'TypeError' && error.message.includes('fetch')) {
         setMessageError('error in conecction')
       }
@@ -51,5 +50,5 @@ export const useFetch = () => {
     setTextUrl(e.target.value)
   }
 
-  return [loading, messageError, textUrl, data, { handleSubmit, handleChange, clearItem}];
+  return [loading, messageError, textUrl, data, { handleSubmit, handleChange }];
 }
